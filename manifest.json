@@ -1,0 +1,10 @@
+{
+  "id": "timestamp-cleaner",
+  "name": "Timestamp Cleaner",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "一键去除 YouTube/播客转录文稿中的时间戳，支持粘贴时自动清理。覆盖冒号格式和中文格式（分秒）。",
+  "author": "keatemorishita-svg",
+  "authorUrl": "https://github.com/keatemorishita-svg",
+  "isDesktopOnly": false
+}
