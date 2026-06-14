@@ -1,4 +1,4 @@
-# Timestamp Cleaner
+# ACA
 
 > Obsidian 插件 —— 粘贴 YouTube/播客转录文稿时自动清除时间戳。支持中英文 8 种格式，三段式正则引擎，即粘即净。
 
@@ -47,7 +47,7 @@
 
 ```bash
 cd your-vault/.obsidian/plugins
-git clone https://github.com/keatemorishita-svg/timestamp-cleaner.git
+git clone https://github.com/keatemorishita-svg/aca.git
 ```
 
 然后重启 Obsidian，在设置 → 第三方插件中启用。
@@ -57,7 +57,7 @@ git clone https://github.com/keatemorishita-svg/timestamp-cleaner.git
 安装 [BRAT](https://github.com/TfTHacker/obsidian42-brat) 插件后，添加 Beta 仓库：
 
 ```
-keatemorishita-svg/timestamp-cleaner
+keatemorishita-svg/aca
 ```
 
 ## 使用

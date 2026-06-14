@@ -164,8 +164,8 @@ class TimestampCleanerPlugin extends Plugin {
                         return;
                     }
                     const hasTs = hasTimestamps(raw);
-                    console.log('[TimestampCleaner] 剪贴板长度:', raw.length, '含时间戳:', hasTs);
-                    console.log('[TimestampCleaner] 原文前200字:', raw.substring(0, 200));
+                    console.log('[ACA] 剪贴板长度:', raw.length, '含时间戳:', hasTs);
+                    console.log('[ACA] 原文前200字:', raw.substring(0, 200));
 
                     if (!hasTs) {
                         editor.replaceSelection(raw);
@@ -173,11 +173,11 @@ class TimestampCleanerPlugin extends Plugin {
                         return;
                     }
                     const cleaned = removeTimestamps(raw);
-                    console.log('[TimestampCleaner] 清理后前200字:', cleaned.substring(0, 200));
+                    console.log('[ACA] 清理后前200字:', cleaned.substring(0, 200));
                     editor.replaceSelection(cleaned);
                     new Notice(`已粘贴并清理 ${raw.length - cleaned.length} 字符时间戳`);
                 } catch (e) {
-                    console.error('[TimestampCleaner] 错误:', e);
+                    console.error('[ACA] 错误:', e);
                     new Notice('无法读取剪贴板');
                 }
             }
@@ -233,7 +233,7 @@ class TimestampCleanerPlugin extends Plugin {
                 } catch (e) {
                     notice.hide();
                     new Notice(`优化失败: ${e.message}`, 8000);
-                    console.error('[TimestampCleaner] AI error:', e);
+                    console.error('[ACA] AI error:', e);
                 }
             }
         });
@@ -284,13 +284,13 @@ class TimestampCleanerPlugin extends Plugin {
                     editor.replaceSelection(cleaned);
                 }
             } catch (e) {
-                console.error('[TimestampCleaner] pasteCapture error:', e);
+                console.error('[ACA] pasteCapture error:', e);
             }
         };
         document.addEventListener('paste', pasteCapture, true);
         this.register(() => document.removeEventListener('paste', pasteCapture, true));
 
-        console.log('[TimestampCleaner] 插件加载完成');
+        console.log('[ACA] 插件加载完成');
 
         // ---- 设置页 ----
         this.addSettingTab(new TimestampCleanerSettingTab(this.app, this));

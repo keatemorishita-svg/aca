@@ -1,6 +1,6 @@
 {
-  "id": "timestamp-cleaner",
-  "name": "Timestamp Cleaner",
+  "id": "aca",
+  "name": "ACA",
   "version": "1.0.0",
   "minAppVersion": "0.15.0",
   "description": "一键去除 YouTube/播客转录文稿中的时间戳，支持粘贴时自动清理。覆盖冒号格式和中文格式（分秒）。",
